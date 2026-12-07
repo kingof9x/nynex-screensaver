@@ -112,6 +112,7 @@ jobs:
           path: |
             dist/nynex.exe
             dist/README.md
+          retention-days: 7
 
 
   linux:
@@ -165,6 +166,7 @@ jobs:
           path: |
             nynex-linux-x86_64
             nynex-screensaver-linux-x86_64.tar.gz
+          retention-days: 7
 
 
   release:
